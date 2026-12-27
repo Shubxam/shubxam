@@ -29,14 +29,14 @@
 <!--START_SECTION:waka-->
 
 ```rust
-From: 27 November 2026 - To: 19 December 2026
+From: 27 November 2026 - To: 27 December 2026
 
 Total Time: 0 hrs 36 mins
 
 Markdown   0 hrs 25 mins         █████████████████░░░░░░░░   68.20 %
-Unknown    0 hrs 7 mins          ████▒░░░░░░░░░░░░░░░░░░░░   17.97 %
-HTML       0 hrs 3 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   07.03 %
-Lua        0 hrs 2 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.24 %
+Unknown    0 hrs 7 mins          ████▒░░░░░░░░░░░░░░░░░░░░   17.95 %
+HTML       0 hrs 3 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   07.04 %
+Lua        0 hrs 2 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.25 %
 KDL        0 hrs 1 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.56 %
 ```
 
